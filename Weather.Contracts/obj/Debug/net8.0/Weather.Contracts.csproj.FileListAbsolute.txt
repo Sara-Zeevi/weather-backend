@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\bin\Debug\net8.0\Weather.Contracts.deps.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\bin\Debug\net8.0\Weather.Contracts.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\bin\Debug\net8.0\Weather.Contracts.pdb
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.AssemblyInfo.cs
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\refint\Weather.Contracts.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\Weather.Contracts.pdb
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Contracts\obj\Debug\net8.0\ref\Weather.Contracts.dll

@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\bin\Debug\net9.0\Weather.Gateway.deps.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\bin\Debug\net9.0\Weather.Gateway.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\bin\Debug\net9.0\Weather.Gateway.pdb
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\bin\Debug\net9.0\Weather.Contracts.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\bin\Debug\net9.0\Weather.Contracts.pdb
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.AssemblyInfo.cs
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather..49F4DA05.Up2Date
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\refint\Weather.Gateway.dll
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\Weather.Gateway.pdb
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net9.0\ref\Weather.Gateway.dll

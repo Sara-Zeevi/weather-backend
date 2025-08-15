@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\User\source\repos\AppWeatherSolutionFolder\Weather.Gateway\obj\Debug\net8.0\staticwebassets.build.json

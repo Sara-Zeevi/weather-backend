@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "Weather.Gateway.Controllers.WeatherController",
+    "Method": "GetWeatherLogs",
+    "RelativePath": "api/Weather/logs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Weather.Gateway.Controllers.WeatherController",
+    "Method": "GetWeatherNow",
+    "RelativePath": "api/Weather/now",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
